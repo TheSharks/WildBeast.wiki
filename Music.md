@@ -1,5 +1,6 @@
 # Music sidenotes
 ## Windows
+**Assuming a x64 version of Windows.**    
 ### FFMPEG
 First, download a ***static*** FFMPEG build from [this site.](http://ffmpeg.zeranoe.com/builds/)   
 Next, unzip the files to a convenient location (Recommended; `C:\ffmpeg`, you'll thank me later), you'll need to use [7-Zip](http://www.7-zip.org/) to open the file format FFMPEG is compressed with.   
