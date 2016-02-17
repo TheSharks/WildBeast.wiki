@@ -14,4 +14,4 @@ When the console does *not* output red text of any kind, you have successfully i
 
 ## Linux
 **Assuming Ubuntu or any other Ubuntu flavor.**    
-Just run `sudo apt-get install build-essential -y` and try `npm install` again.
+Just run `sudo apt-get install build-essential -y`, and `sudo apt-get install ffmpeg -y` and try `npm install` again, if installing ffmpeg fails because there is no release candidate for your release, run `sudo add-apt-repository ppa:mc3man/trusty-media && sudo apt-get update && sudo apt-get install ffmpeg -y` and try again
