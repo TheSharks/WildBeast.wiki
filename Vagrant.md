@@ -5,7 +5,8 @@ When Vagrant and VirtualBox are installed, please reboot your PC.
 When your PC is rebooted, open up a command prompt in the folder you've unzipped the botfiles to.  
 If you haven't already, edit the config.json file, there is no need to move this as Vagrant will dynamically link the files.    
 Enter `vagrant up`, then Vagrant will install all the required things for the bot to work.    
-If you encounter problems, you may need to manually set Vagrant up.   
+If you encounter problems, you may need to manually set Vagrant up.    
+If you wish to stop the bot, CTRL+C out of the logstream and run `vagrant destroy`      
 
 ## Manual Vagrant setup
 **Note that this is only needed if the normal setup failed.**    
