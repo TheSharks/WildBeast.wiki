@@ -18,7 +18,7 @@ sudo apt-get install -y git
 git clone https://github.com/SteamingMutt/WildBeast.git
 cd WildBeast
 npm install
-rm config.example.json config.json
+mv config.example.json config.json
 nano config.json
 ```
 Now a GUI interface will open wherein you can edit the config.json, edit it to your preferences.     
