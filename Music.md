@@ -8,6 +8,7 @@ Next, you'll need to add FFMPEG to "path", so WildBeast can call for it, to do t
 
 ### Node-opus
 The most important thing about node-opus is that it needs [Python v2.7.11](https://www.python.org/downloads/release/python-2711/) and Visual Studio ([Community edition](https://www.visualstudio.com/downloads/download-visual-studio-vs) will do)   
+When installing Visual Studio, include [**Visual C++**](http://imgur.com/rOXRW8I) under the *Programming Languages* dropdown menu.     
 Be sure that when installing Python, confirm that you're adding it to Path, the installer will do that for you if you enable that.    
 When Visual Studio and Python are installed, open a console window in the bot folder and type `npm install node-opus`, if you encounter red text in your console, you might want to restart your computer before trying again.   
 When the console does *not* output red text of any kind, you have successfully installed node-opus!  
