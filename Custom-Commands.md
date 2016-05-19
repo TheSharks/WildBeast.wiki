@@ -20,3 +20,25 @@ exports.Commands = Cmds
 6. Custom commands cannot clash with default commands.
 7. Files need to be in the `custom` directory within the `commands` directory.
 8. Commands are Objects added to an Array, commands are **not** an Array within an Object.
+
+## Quick example
+Here, we're gonna make a quick ping command.   
+```js
+// Let's assume we're making a whole new file just for this.
+var Commands = [] // This is the array to which we will declare the commands.
+
+Commands.ping = { // Declare the function name, note that this is not tied in with help.
+  name: 'ping', // This defines the name used for help
+  help: 'Ping pong mofo!', // Defines the help text displayed in help
+  noDM: true, // Disallows the usage of this command in DM
+  timeout: 10, // Declares how many seconds this commands cools down for
+  usage: '<pong>', // This comes as an example in help, if not defined, help only displays the command name
+  aliases: ['pong'], // Declares what hardcoded aliases are tied in with this command
+  level: 0, // Defines what level an user should at least be to use this command
+  fn: function(msg, suffix, bot) { // Let's start making our actual function
+    msg.channel.sendMessage('PONG')
+  }
+}
+
+exports.Commands = Commands // Expose the commands to commandcontrol.
+```
