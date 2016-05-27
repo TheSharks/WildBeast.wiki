@@ -16,4 +16,4 @@ If all checks are positive, the command is executed.
 
 ## Notable exceptions
 - Master users aren't required to have an entry in any of the databases.
-- NSFW commands can't be used by anyone, not even masters, if the channel doesn't allow it.
+- NSFW commands can't be used by anyone, not even by masters, if the channel doesn't allow it.
