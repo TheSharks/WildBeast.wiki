@@ -4,7 +4,7 @@ The Discord gateway allows you to split your guilds off into multiple 'shards', 
 In shard mode, the distribution of guilds is calculated by `(guild_id >> 22) % num_shards == shard_id`. Guilds that are not on your shard will not appear on the shard list, meaning they will not show up in the `guilds` object in the ready packet, and that you won't receive any events for guilds not on your shard.   
 
 `num_shards` must be greater than 2. (Having 1 shard is pointless as that is the default operation mode)    
-`shard_id` must not exceed `num_shards`, and should start at 0.    
+`shard_id` must not exceed or be equal to `num_shards`, and should start at 0.    
 
 To start WildBeast in shard mode, change your start-up command:
 ```bash
