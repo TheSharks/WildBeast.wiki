@@ -33,6 +33,7 @@ Commands.ping = { // Declare the function name, note that this is not tied in wi
   noDM: true, // Disallows the usage of this command in DM
   timeout: 10, // Declares how many seconds this commands cools down for
   usage: '<pong>', // This comes as an example in help, if not defined, help only displays the command name
+  overwrite: true, // If true, overwrite default commands with the same function name
   aliases: ['pong'], // Declares what hardcoded aliases are tied in with this command
   hidden: true, // Hides this commands from help
   level: 0, // Defines what level an user should at least be to use this command
