@@ -10,7 +10,8 @@ Starting at version 3.0.0, WildBeast allows for the addition of self written .js
 
 ## Property declaration
 Command Objects consist of properties defining the process of running this command.
-- `name`: Defines command name, note that this is tied in with help and **not** how the command is called upon. Mandatory   - `help`: Defines the message displayed in help. Mandatory   
+- `name`: Defines command name, note that this is tied in with help and **not** how the command is called upon. Mandatory   
+- `help`: Defines the message displayed in help. Mandatory   
 - `level`: Defines minimum access level an user needs to execute this command, can also be `master` to enforce a master user only policy. Mandatory   
 - `fn`: Defines the actual Discordie function to execute. Mandatory   
 - `noDM`: If set to true, disallow usage of this command in direct messages. Optional   
