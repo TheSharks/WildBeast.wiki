@@ -22,9 +22,9 @@ You will be asked for a password when doing the command, that's all that really 
 **Keep this in mind when setting up, so you don't waste our time with errors that stem from lacking permissions!**
 This does of course not apply to you who choose to not do the basic initial server setup and instead run as root.
 ####Installing Node
-First off, we'll install Node.JS, the library WildBeast uses. Using version 5.10.1 or lower is recommended.
+First off, we'll install Node.JS, the library WildBeast uses. The current 6.x.x version works fine.
 ```bash
-wget -qO- https://deb.nodesource.com/setup_4.x | sudo bash -
+wget -qO- https://deb.nodesource.com/setup_6.x | sudo bash -
 ```
 After that is completed, you can check your Node version by executing the following:
 ```bash
