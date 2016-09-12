@@ -19,7 +19,7 @@ Property list:
 - `name`: Command name. This is tied the name of the command's help module and **not** its callback name. :exclamation:
 - `help`: Defines the message displayed when `help <command>` is ran. :exclamation:
 - `level`: Defines minimum access level a user needs to execute this command, set to `master` to restrict usage to masters only. :exclamation:
-- `fn`: Defines the DiscordIE function to execute. :exclamation:
+- `fn`: Defines the Discordie function to execute. :exclamation:
 - `noDM`: If set to true, disallows usage in direct messages.
 - `timeout`: Defines how many seconds the command will be on timeout for. These are server specific.
 - `usage`: Defines what will displayed as the example of its usage in the help command.
