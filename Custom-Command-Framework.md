@@ -1,6 +1,6 @@
-This is the cheat sheet for the WildBeast command creation syntax. Using these elements, you can build the command you really want to get into your own instance.
+This is the cheat sheet for the WildBeast command framework. Using these elements, you can build the command you really want to get into your own instance.
 
-**NOTE:** Do not come to us with questions on how to write custom commands, some basic JavaScript and programming knowledge is required!
+**NOTE:** Do not come to us with questions on how to write custom commands, some basic JavaScript and programming knowledge is required. We won't give you assistance in writing your commands beyond what is listed on this page!
 
 ## Custom Commands
 Starting at version 3.0.0, WildBeast allows for the addition of user created .js files with commands, given that they are written in the **exact** same format as default files. This page provides you with the tools you need to create your own commands.
