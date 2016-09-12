@@ -25,9 +25,9 @@ We provide very extensive guides on installing WildBeast over here on the wiki, 
 
 **Resources for selfhosters**
 
-[Windows installation guide](https://github.com/SteamingMutt/WildBeast/wiki/Installation-Guide-For-Windows)
-[Linux installation guide](https://github.com/SteamingMutt/WildBeast/wiki/Installation-Guide-For-Linux)
-[Updating guide](https://github.com/SteamingMutt/WildBeast/wiki/Updating-WildBeast)
+- [Windows installation guide](https://github.com/SteamingMutt/WildBeast/wiki/Installation-Guide-For-Windows)
+- [Linux installation guide](https://github.com/SteamingMutt/WildBeast/wiki/Installation-Guide-For-Linux)
+- [Updating guide](https://github.com/SteamingMutt/WildBeast/wiki/Updating-WildBeast)
 
 ##Discord server
 We run a Discord server in which you can test WildBeast's functionality in our own sandboxes. Feel free to come over to chat, meet fellow coders and users alike or just hang out with the community! Click the banner below to get started.
