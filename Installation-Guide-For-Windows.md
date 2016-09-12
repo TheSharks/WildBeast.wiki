@@ -12,8 +12,9 @@ Welcome to the installation guide for WildBeast on Windows! In this guide, we'll
 ##Installation
 General note: Quite a few steps in this guide will be using administrative permissions. Therefore we recommend that you are logged into an administrator account to not have to type the admin password every time you perform something.
 ####Installing Node
-Go to [the NodeJS 5.10.1 download page](https://nodejs.org/download/release/v5.10.1/) and download the version relevant to your OS bit version, either `node-v5.10.1-x64.msi` or `node-v5.10.1-x86.msi`, the latter is for 32-bit Windows systems.
-Once you've downloaded that, run the installer. It's pretty straight forward, just make sure that the features tab looks like this.
+Go to [the NodeJS download page](https://nodejs.org/en/download/current/) and download the version relevant to your OS bit version.
+
+It's pretty straight forward, just make sure that the features tab looks like this.
 
 ![Node setup parts](https://s17.postimg.org/uyn914gq7/nodesetup.png)
 
