@@ -23,6 +23,12 @@ In addition, WildBeast has its very own command building syntax which is very ea
 ##Selfhosting
 We provide very extensive guides on installing WildBeast over here on the wiki, written by our trusty paperworker LWTechGaming. Currently we support installation on Windows and Ubuntu systems. Docker guides are on their way.
 
+**Resources for selfhosters**
+
+[Windows installation guide](https://github.com/SteamingMutt/WildBeast/wiki/Installation-Guide-For-Windows)
+[Linux installation guide](https://github.com/SteamingMutt/WildBeast/wiki/Installation-Guide-For-Linux)
+[Updating guide](https://github.com/SteamingMutt/WildBeast/wiki/Updating-WildBeast)
+
 ##Discord server
 We run a Discord server in which you can test WildBeast's functionality in our own sandboxes. Feel free to come over to chat, meet fellow coders and users alike or just hang out with the community! Click the banner below to get started.
 
