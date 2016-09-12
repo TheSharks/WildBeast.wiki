@@ -14,7 +14,9 @@ General note: Quite a few steps in this guide will be using administrative permi
 ####Installing Node
 Go to [the NodeJS 5.10.1 download page](https://nodejs.org/download/release/v5.10.1/) and download the version relevant to your OS bit version, either `node-v5.10.1-x64.msi` or `node-v5.10.1-x86.msi`, the latter is for 32-bit Windows systems.
 Once you've downloaded that, run the installer. It's pretty straight forward, just make sure that the features tab looks like this.
+
 ![Node setup parts](https://s17.postimg.org/uyn914gq7/nodesetup.png)
+
 When that's installed, it's time to retrieve the WB repository.
 ####Installing Git and retrieving WildBeast
 Next we'll install Git to be able to download WildBeast.
@@ -23,13 +25,16 @@ Start off by going to [the Git download page](https://git-scm.com/downloads) and
 **NOTE:** The installation process of Git has to go exactly as described below, otherwise you will have to take longer ways around!
 
 Once downloaded, run the installer. Read the license and continue. Once you get to the component selection, *make sure that it looks at least like this!*
+
 ![Component selection](https://s12.postimg.org/a0mn10p31/gitsetup1.png)
 
 After selecting the start menu folder, this is where things get precise. **Make sure that you tick the boxes exactly as follows!**
+
 ![Git 1](https://s10.postimg.org/pbmkgnse1/gitsetup2.png)
 ![Git 2](https://s10.postimg.org/7mutp1gmx/gitsetup3.png)
 ![Git 3](https://s10.postimg.org/auzb232wp/gitsetup4.png)
 ![Git 4](https://s10.postimg.org/e33sf4p6h/gitsetup5.png)
+
 **And in text:**
 `Use Git from Git Bash only` (In *Adjusting your PATH environment*)
 `Checkout Windows-style, commit Unix-style endings` (In *Configure the line ending conversions*)
@@ -48,7 +53,9 @@ Type the following command into Git Bash:
 git clone https://github.com/SteamingMutt/WildBeast.git -b master
 ```
 Let it clone the Git repository. When it's done, you should have the following output.
+
 ![Successfully cloned](https://s16.postimg.org/uyuqfkmj9/gitclone.png)
+
 **NOTE:** If you get any errors, see [the FAQ]() before asking questions! (FILL IN THE LINK STILL)
 
 Now, why did we do it this way? The reason is simple: Ease of updating. If we make a commit to the repository (Smaller update), you can apply that update to your bot in seconds *without having to redo anything*. If you downloaded a ZIP package, you would **have to redownload the entire ZIP package again before it's updated!**
@@ -137,24 +144,23 @@ cse | Deprecated and not required, don't bother with this. | This will be remove
     	- This API is used to retrieve data from YouTube, related to music playback.
     		1. Go to https://console.developers.google.com and create a new project. Name it whatever you fancy. Nothing else needs to be changed unless you want to change the project ID or the app engine location.
     		2. Wait a while as the project is being created.
-    		3. When the creation process is completed, you'll get taken to the screen below. Click "YouTube Data API" as highlighted below. ![YT Data API](https://s10.postimg.org/86fmqm6kp/googleapi_lib.png)
+    		3. When the creation process is completed, you'll get taken to the screen below. Click "YouTube Data API" as highlighted below.
+![YT Data API](https://s10.postimg.org/86fmqm6kp/googleapi_lib.png)
     		4. When the API page opens, click the "Enable" button in the top bar. Then you will get a warning saying that you need to create creditentials. That's exactly what we will do.
     		5. Click the "Go to creditentials" button. In the next dropdowns, make them look like following.
-
-            ![Creditentials](https://s21.postimg.org/ajmb4jah3/ytapi.png)
+![Creditentials](https://s21.postimg.org/ajmb4jah3/ytapi.png)
     		6. Hit "What creditentials do I need?" and the page will generate a Google API key for you. Copy the API key and replace the "A google key" placeholder with that key in the config.
-	- Mashape
-		- This API is used with the `fortunecow` command.
-			1. Go to [the Mashape site](https://market.mashape.com/login) and login as you prefer, GitHub login is supported.
-			2. Navigate to the [Mashape APIs dashboard](https://market.mashape.com/dashboard) and add a new application. Name it as you wish.
-			3. Once the app is created, click "Add API to your application" and search for `fortunecow`.
-			4. Open the fortunecow API page and in one of the dropdowns on the left, change it to the application you just created and hit "Test Endpoint" on any you wish to test. Only one is required.
-			5. This will add the API to your application. Navigate back to the dashboard and click on the app itself. It should now have an appearance that resembles to this.
-			![Mashape App Page](https://s4.postimg.org/oounhvvj1/mashapeapp.png)
-
-			7. 6. Hit "Get the keys" in the top-right corner. In the drop-down menu that is opened, select "Production". This will be your Mashape API key for that application. Copy that and replace the "A mashape key" placeholder in the config with that key.
-	- CSE
-		- This option isn't required anymore and can safely be left alone. If you really want to get one you can, but it won't do anything and you'll have to do that yourself.
+    - Mashape
+    	- This API is used with the `fortunecow` command.
+		1. Go to [the Mashape site](https://market.mashape.com/login) and login as you prefer, GitHub login is supported.
+		2. Navigate to the [Mashape APIs dashboard](https://market.mashape.com/dashboard) and add a new application. Name it as you wish.
+		3. Once the app is created, click "Add API to your application" and search for `fortunecow`.
+		4. Open the fortunecow API page and in one of the dropdowns on the left, change it to the application you just created and hit "Test Endpoint" on any you wish to test. Only one is required.
+		5. This will add the API to your application. Navigate back to the dashboard and click on the app itself. It should now have an appearance that resembles to this.
+		![Mashape App Page](https://s4.postimg.org/oounhvvj1/mashapeapp.png)
+		7. Hit "Get the keys" in the top-right corner. In the drop-down menu that is opened, select "Production". This will be your Mashape API key for that application. Copy that and replace the "A mashape key" placeholder in the config with that key.
+    - CSE
+    	- This option isn't required anymore and can safely be left alone. If you really want to get one you can, but it won't do anything and you'll have to do that yourself.
 
 That's all, your config should now be ready to rock! Save it as `config.json` (**NOT** `config.example.json` as the bot will error if you do. TLDR: Don't hit Ctrl+S, hit Ctrl+Alt+S).
 
