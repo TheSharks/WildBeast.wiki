@@ -13,7 +13,7 @@ The Discord gateway allows you to split your guilds off into multiple 'shards'. 
 
 What this in practice means is that if you run 22 shards for 2500 guilds, those guilds would be distributed over those shards. This would mean an approximate of 114 guilds/shard.
     
-With shard mode activated, the distribution of guilds is calculated with the function `(guild_id >> 22) % num_shards == shard_id`. Guilds that are not on your shard will not appear in the shard list, meaning they will not show up in the `guilds` object in the ready packet. You won't in additionreceive any events for guilds not on your shard.   
+With shard mode activated, the distribution of guilds is calculated with the function `(guild_id >> 22) % num_shards == shard_id`. Guilds that are not on your shard will not appear in the shard list, meaning they will not show up in the `guilds` object in the ready packet. You won't in addition receive any events for guilds not on your shard.   
 
 **Notes:**
 `num_shards` must be greater than 2. Even numbers are good to have. (Having 1 shard is pointless as that is the default operation mode)    
