@@ -9,3 +9,9 @@ A. You're trying to install WildBeast in a location that requires administrative
 Q. Git complains about that local changes would be overwritten by a merge and will not pull the repository.  
 
 A. You have most likely made changes to files that the merge would overwrite and therefore it will not do it as it protects your work from being destroyed. Do `git reset --hard` in the bot's folder and try again. **Note:** This will discard your local changes!
+
+##WildBeast issues
+
+Q. I get an error saying "No config file found, make one using the example and restart WildBeast", what should I do?
+
+A. You've likely misconfigured something. Verify that you've followed the syntax and filled it in properly.
