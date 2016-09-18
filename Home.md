@@ -2,7 +2,7 @@
 WildBeast is a multifunction Discord bot intended to be able to perform various tasks, ranging from easy server moderation (Kick, ban) to having fun (8Ball etc.) in your Discord server. All created with customizability and ease of use in mind.
 
 ##General information
-WildBeast was originally written by SteamingMutt "Dougley", Mirrorbreak "Mirrow" and Perpetucake. Since then it has became one of the more widely used Discord bots, with over 16000 servers and counting only on the official WildBot.
+WildBeast was originally written by [SteamingMutt](https://github.com/SteamingMutt) "Dougley", [Mirrorbreak](https://github.com/Mirrorbreak) "Mirrow" and Perpetucake. Since then it has became one of the more widely used Discord bots, with over 16000 servers and counting only on the official WildBot.
 
 It is written in JavaScript Node.JS, using the DiscordIE library.
 
