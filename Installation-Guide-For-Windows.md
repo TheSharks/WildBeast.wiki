@@ -51,7 +51,7 @@ You'd want to figure out where you want the bot to be downloaded. Something simp
 When you've found the location of your choice, hit Shift+Right click and select `Git Bash here`. This will open the Git Bash console.
 Type the following command into Git Bash:
 ```bash
-git clone https://github.com/SteamingMutt/WildBeast.git -b master
+git clone https://github.com/TheSharks/WildBeast.git -b master
 ```
 Let it clone the Git repository. When it's done, you should have the following output.
 
