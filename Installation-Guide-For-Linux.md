@@ -41,7 +41,7 @@ apt-get install git
 ```
 When the install completes, clone the WildBeast Git repository.
 ```bash
-git clone https://github.com/SteamingMutt/WildBeast.git
+git clone https://github.com/TheSharks/WildBeast.git
 ```
 If you mess something up during the installation process, you can delete the directory with `rm -d -f -r /WildBeast` and reclone the Git repo.
 ####Installing additional dependencies
