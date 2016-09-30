@@ -162,6 +162,14 @@ cse | Deprecated and not required, don't bother with this. | This will be remove
 		7. Hit "Get the keys" in the top-right corner. In the drop-down menu that is opened, select "Production". This will be your Mashape API key for that application. Copy that and replace the "A mashape key" placeholder in the config with that key.
     - CSE
     	- This option isn't required anymore and can safely be left alone. If you really want to get one you can, but it won't do anything and you'll have to do that yourself.
+    - Twitch
+        - This API is used with the `twitch` command. This will be the client ID the bot passes to Twitch when retrieving stream status.
+			1. Go to the [Twitch Connections page](https://www.twitch.tv/settings/connections), scroll down to the bottom and click "Register new application".
+			2. Fill in the fields. Name should be your app name, and set the Redirect URI to `http://localhost` unless you want something to function differently. Set the app type to "Chat Bot" as that's what you're basically doing here.
+		![Twitch app](https://s4.postimg.org/gpvrfsebx/twitchapp.png)
+			3. Click "Register". This will take you to the application management page. Down towards the bottom, there will be a section saying "Client ID".
+		![Twitch app management](https://s22.postimg.org/tjz4qes69/twitchappmanage.png)
+			4. Copy that character sequence and replace the "A twitch Client-ID" placeholder in the config with that ID.
 
 That's all, your config should now be ready to rock! Save it as `config.json` (**NOT** `config.example.json` as the bot will error if you do. TLDR: Don't hit Ctrl+S, hit Ctrl+Alt+S).
 
