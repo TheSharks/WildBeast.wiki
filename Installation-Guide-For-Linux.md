@@ -26,7 +26,7 @@ First off, we'll install Node.JS, the library WildBeast uses. The current 6.x.x 
 ```bash
 wget -qO- https://deb.nodesource.com/setup_6.x | sudo bash -
 sudo apt-get install -y nodejs
-apt-get install -y build-essential
+sudo apt-get install -y build-essential
 ```
 After that is completed, you can check your Node version by executing the following:
 ```bash
