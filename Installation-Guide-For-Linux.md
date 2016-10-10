@@ -52,7 +52,6 @@ Now it's time to install the rest of the dependencies for WildBeast. Change the 
 Next, we will install FFMPEG. **This is a crucial step if you want to use music playback, so pay attention!**
 Run these commands subsequently:
 ```bash
-sudo apt-get install build-essential -y
 sudo apt-get install ffmpeg -y
 ```
 Without changing workdir, we'll now install the Node modules required for usage in WildBeast. Execute the following:
