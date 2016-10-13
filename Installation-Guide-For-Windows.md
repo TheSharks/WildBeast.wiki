@@ -94,6 +94,9 @@ oauth | The OAuth URL for the bot. | Refer to the "Making the config" section.
 Property | Explanation | Notes
 -------- | ----------- | -----
 prefix | The command prefix the bot will use. | Can be a special character like `/` etc.
+autodeletemsg | Automatically delete music-related messages after a while. | The time for this is possible to configure. Boolean.
+deleteTimeout | The amount of time after which to delete the messages. | Insert time in milliseconds, default 3000.
+deleteTimeoutLong | Same as above, but for messages that have a longer timeout.  | For now only [this message](https://github.com/TheSharks/WildBeast/blob/master/runtime/internal/voice.js#L204) uses the long timeout. In milliseconds, default 6000.
 ####Permissions section
 Property | Explanation | Notes
 -------- | ----------- | -----
@@ -107,6 +110,7 @@ imgflip | Your [imgflip](https://imgflip.com) login details. | Used in certain m
 google | For retrieving data from YouTube. | Refer to the "Making the config" section.
 mashape | For retrieving the Fortune Cow. | Refer to the "Making the config" section.
 cse | Deprecated and not required, don't bother with this. | This will be removed at some point.
+twitchId | For retrieving status of whether a user on Twitch is streaming or not. | Refer to the "Making the config" section.
 ###Making the config
 - OAuth app
 	1. We'll start off by creating an OAuth application in Discord's developer interface so that the bot can login.
