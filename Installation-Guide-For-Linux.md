@@ -121,6 +121,7 @@ prefix | The command prefix the bot will use. | Can be a special character like 
 autodeletemsg | Automatically delete music-related messages after a while. | The time for this is possible to configure. Boolean.
 deleteTimeout | The amount of time after which to delete the messages. | Insert time in milliseconds, default 3000.
 deleteTimeoutLong | Same as above, but for messages that have a longer timeout.  | For now only [this message](https://github.com/TheSharks/WildBeast/blob/master/runtime/internal/voice.js#L204) uses the long timeout. In milliseconds, default 6000.
+maxvcslots | How many concurrent voice connections the bot can have until it won't join more. | Default limit is 10, depends on the beefyness of your system.
 ####Permissions section
 Property | Explanation | Notes
 -------- | ----------- | -----
@@ -151,10 +152,11 @@ twitchId | For retrieving status of whether a user on Twitch is streaming or not
 		- If the URL works as intended, copy it and replace "URL" in the config with the one you copied.
 		- You can also open the URL and add your bot to the server at this point, so you don't forget it. It will have the permissions it wants precalculated due to the number after the `permissions` property. Just select your server from the dropdown list and add it. The bot won't do anything at this stage because we're not finished yet.
 		- If you can't select your server, it might be that you lack Manage Server permissions.
-- Prefix
+- Prefix and other settings
 	- Setting the command prefix isn't really [rocket science](http://takeb1nzyto.space). This can be any special character, for instance `/`, `?` and so forth.
 	- You can also use multiple characters as a prefix, for instance `!!` and `++`.
 	- Note that there is always a so-called global prefix: A mention. Saying `@BotName` in chat will function as a prefix as well. **This doesn't need to be specified in the config as it's always active.**
+	- The rest of the options are straight forward. `autodeletemsg` can be true or false, the message deletion times can be whatever you fancy in milliseconds and `maxvcslots` is just a number.
 - Permissions
 	- This is a section that has a very interesting gimmick to it.
 		- WildBeast has a command named `setlevel` which will set the level of a user. **However**, that is written into a server-specific config. Which means that if you set the level of someone to 2 in Server1, they will not be level 2 in Server2, for example.
