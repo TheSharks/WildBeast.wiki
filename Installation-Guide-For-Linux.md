@@ -89,7 +89,7 @@ npm rebuild youtube-dl
 Next we'll make a config file for WildBeast. Unless you love your command line and editing stuff that way, this is the step where we'd advise you to bring out FileZilla. Using this program, you can transfer files from and to the server. This speeds up the editing process.
 
 Start up FileZilla and open the server manager by hitting Ctrl+S. Click "New Site" and name it whatever you prefer. Then fill in the server's IP address. By default, SFTP (SSH File Transfer Protocol) connections go to port 22.
-In the dropdown menu below, select SFTP. **Using normal FTP will initiate [maxmimum borkdrive](https://cdn.discordapp.com/attachments/196995089858297857/209314092844974080/1468724776872.jpg) so don't use that.**
+In the dropdown menu below, select SFTP. **Using normal FTP will initiate [maximum borkdrive](https://cdn.discordapp.com/attachments/196995089858297857/209314092844974080/1468724776872.jpg) so don't use that.**
 In the field below, you'll be setting the login method. Depending on the level of privacy or ease you want, you can select either *Normal* or *Ask for password*. Fill in your login details accordingly.
 
 Unless you know what you are doing, **don't touch the rest of the tabs**. They are fine as they are.
@@ -175,12 +175,13 @@ twitchId | For retrieving status of whether a user on Twitch is streaming or not
     	- This API is used to retrieve data from YouTube, related to music playback.
     		1. Go to https://console.developers.google.com and create a new project. Name it whatever you fancy. Nothing else needs to be changed unless you want to change the project ID or the app engine location.
     		2. Wait a while as the project is being created.
-    		3. When the creation process is completed, you'll get taken to the screen below. Click "YouTube Data API" as highlighted below.
-![YT Data API](https://s10.postimg.org/86fmqm6kp/googleapi_lib.png)
-    		4. When the API page opens, click the "Enable" button in the top bar. Then you will get a warning saying that you need to create creditentials. That's exactly what we will do.
-    		5. Click the "Go to creditentials" button. In the next dropdowns, make them look like following.
-![Creditentials](https://s21.postimg.org/ajmb4jah3/ytapi.png)
-    		6. Hit "What creditentials do I need?" and the page will generate a Google API key for you. Copy the API key and replace the "A google key" placeholder with that key in the config.
+    		3. When the creation process is completed, you'll get taken to the Dashboard screen of the project. In the sidebar on the left, click "Library".
+    		4. This will take you to the API library. Select "YouTube Data API" as highlighted below.
+			![YT Data API](https://s10.postimg.org/86fmqm6kp/googleapi_lib.png)
+    		5. When the API page opens, click the "Enable" button in the top bar. Then you will get a notification saying that you need to create creditentials. That's exactly what we will do.
+    		6. Click the "Go to creditentials" button. In the next dropdowns, make them look like following.
+			![Creditentials](https://s21.postimg.org/ajmb4jah3/ytapi.png)
+    		7. Hit "What creditentials do I need?" and the page will generate a Google API key for you. Copy the API key and replace the "A google key" placeholder with that key in the config.
     - Mashape
     	- This API is used with the `fortunecow` command.
 		1. Go to [the Mashape site](https://market.mashape.com/login) and login as you prefer, GitHub login is supported.
@@ -196,9 +197,9 @@ twitchId | For retrieving status of whether a user on Twitch is streaming or not
         - This API is used with the `twitch` command. This will be the client ID the bot passes to Twitch when retrieving stream status.
 			1. Go to the [Twitch Connections page](https://www.twitch.tv/settings/connections), scroll down to the bottom and click "Register new application".
 			2. Fill in the fields. Name should be your app name, and set the Redirect URI to `http://localhost` unless you want something to function differently. Set the app type to "Chat Bot" as that's what you're basically doing here.
-		![Twitch app](https://s4.postimg.org/gpvrfsebx/twitchapp.png)
+			![Twitch app](https://s4.postimg.org/gpvrfsebx/twitchapp.png)
 			3. Click "Register". This will take you to the application management page. Down towards the bottom, there will be a section saying "Client ID".
-		![Twitch app management](https://s22.postimg.org/tjz4qes69/twitchappmanage.png)
+			![Twitch app management](https://s22.postimg.org/tjz4qes69/twitchappmanage.png)
 			4. Copy that character sequence and replace the "A twitch Client-ID" placeholder in the config with that ID.
 
 That's all, your config should now be ready to rock! Save it as `config.json` (**NOT** `config.example.json` as the bot will error if you do. TLDR: Don't hit Ctrl+S, hit Ctrl+Alt+S) and upload it to the server via FileZilla.
