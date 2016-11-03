@@ -57,7 +57,7 @@ Let it clone the Git repository. When it's done, you should have the following o
 
 ![Successfully cloned](https://s16.postimg.org/uyuqfkmj9/gitclone.png)
 
-**NOTE:** If you get any errors, see [the FAQ]() before asking questions! (FILL IN THE LINK STILL)
+**NOTE:** If you get any errors, see [the FAQ](https://github.com/TheSharks/WildBeast/wiki/Installation-FAQ) before asking questions!
 
 Now, why did we do it this way? The reason is simple: Ease of updating. If we make a commit to the repository (Smaller update), you can apply that update to your bot in seconds *without having to redo anything*. If you downloaded a ZIP package, you would **have to redownload the entire ZIP package again before it's updated!**
 That is the reason to why we use Git to download WildBeast.
@@ -74,13 +74,26 @@ npm install
 This will download the dependencies. Wait until it completes, and when you are able to execute commands again the install has completed. The output is too huge to provide an image of, so you'll have to do without.
 
 If you get errors that say `WARN` and yellow text, you can ignore those. If you however start getting red text, there might be a problem installing. Check that the WildBeast directory does not require admin permissions to execute stuff in. You may come and ask us [over at WildBot's Territory](https://discord.gg/0cFoiR5QVh5LZlQO) if you need help debugging these errors.
+####Installing RethinkDB and creating the DB
+As of WildBeast version 4.0.0, the bot uses RethinkDB to store server-specific data. This includes server owner, customize options and a whole bunch of other things.
+
+**Important note before starting:** Do not fiddle with RethinkDB options or execute commands outside of the ones we tell you to unless you understand RethinkDB and can unbork it yourself. We will not start solving your database if you messed it up.
+
+Click [this link](https://download.rethinkdb.com/windows/rethinkdb-2.3.5.zip) to download the RethinkDB executable. (No worries, that's the official download link)
+
+When the file has downloaded, extract rethinkdb.exe to someplace suitable. We'd recommend creating a new folder on your C:\ drive and naming it RethinkDB, then just put the file in there. Browse to the directory you put the executable in, then hit Shift+Right click and select "Open command window here". In the command prompt, type in the following command:
+```bash
+rethinkdb --bind all
+```
+The RethinkDB server will start up and list some addresses plus other things. When the output resembles to the one displayed below, you're good to go. Just leave the command window open or the server will shut down.
+
+![RethinkDB successful](https://s10.postimg.org/cjv2od0k9/rethinkdb.png)
 
 ##Configuration
 Find `config.example.json` on your PC and open it using Notepad++ or any other code editor. **Do not edit it with Windows Notepad, that will be a mess.**
 ###The config file
-When opening the config file, you should have a file that looks like this. (The CSE is deprecated and likely to be removed, but the others are still needed)
+When opening the config file, you should have a file that looks like the [example config](https://github.com/TheSharks/WildBeast/blob/master/config.example.json) (The CSE is deprecated and likely to be removed, but the others are still needed)
 
-![Example config](https://s22.postimg.org/likjjqfi9/exampleconfig.png)
 We'll now walk you through the different sections in the config and what they do.
 ####Bot section
 Property | Explanation | Notes
@@ -90,6 +103,13 @@ token | OAuth token for the bot. | Refer to the "Making the config" section.
 email | Email for normal user account that the bot will use. | **DO NOT** input your personal login details here.
 password | Password for the account mentioned above. | As above.
 oauth | The OAuth URL for the bot. | Refer to the "Making the config" section.
+####Database section
+Property | Explanation | Notes
+-------- | ----------- | -----
+host | Points to WildBeast's database, localhost by default. | Don't modify unless you have a remote database set up.
+port | Specifies which network port the RethinkDB server is running on. | As above. Default is 28015.
+password | Password to RethinkDB user. | Admin account has no password by default. Don't set a password for the admin account unless you want to have to edit this.
+user | RethinkDB user account to use for accessing the database. | Admin by default. Admin will have permission to all databases so it should stay like this.
 ####Settings section
 Property | Explanation | Notes
 -------- | ----------- | -----
@@ -186,10 +206,11 @@ Congratulations, your WildBeast instance should be ready to launch!
 To test if you've done everything correctly, you can do a "test run" with the bot. This means not making it permanently available, just testing if any errors are spat out when running.
 
 Open a command window in the WildBeast folder (Shift+Right click and select Open command window here)
+Run the following command within the bot's folder:
 ```bash
-node DougBot.js --noinitial
+node DougBot.js
 ```
-The noinitial parameter will skip the configuration process via the console (As you already did that manually in the previous step) and skip straight to running.
+Upon first run, the bot will automatically create the database tables needed to run it.
 
 If the bot runs without any errors, you have had success so far!
 
