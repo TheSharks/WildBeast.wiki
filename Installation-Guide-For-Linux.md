@@ -58,16 +58,15 @@ Without changing workdir, we'll now install the Node modules required for usage 
 ```bash
 npm install
 ```
-This will likely take a while as it has a lot to retrieve. If you get warns (Yellow text) you can ignore them as long as the output is somewhere in the ballpark of the one below.
+This will likely take a while as it has a lot to retrieve. If you get warns (Yellow text) you can ignore them as long as the output resembles to the following.
 ```bash
-WildBeast@3.0.0
-+-- discordie@0.5.6  (git://github.com/qeled/discordie.git#6fce7e8e552bd64663541ffaf374e07cc5b8fd2d)
-| `-- ws@0.8.1
-|   `-- bufferutil@1.2.1
-|     `-- nan@2.3.0
-`-- nedb@1.8.0
+WildBeast@4.0.0 /home/(yourhomedir)
++-- cleverbot-node@0.2.2
+| +-- crypto@0.0.3
+| `-- http@0.0.0
++-- discordie@0.8.1
+(And so forth)
 ```
-(Details may be different)
 
 **Note:** If you get get errors (Red text), there may be different reasons for that. You can try hotfixing with this command:
 ```bash
@@ -83,7 +82,32 @@ If you get errors or the bot fails to run later on, rebuild YTDL by executing th
 ```bash
 npm rebuild youtube-dl
 ```
+####Installing RethinkDB and creating the DB
+As of WildBeast version 4.0.0, the bot uses RethinkDB to store server-specific data. This includes server owner, customize options and a whole bunch of other things.
 
+**Important note before starting:** Do not fiddle with RethinkDB options or execute commands outside of the ones we tell you to unless you understand RethinkDB and can unbork it yourself. We will not start solving your database if you messed it up.
+
+Run the following commands one at a time.
+
+NOTE: The first command is **a single command**. If it takes up multiple lines here in the docs, that is due to physical screen size. **Make sure to paste it in as a whole!**
+```bash
+source /etc/lsb-release && echo "deb http://download.rethinkdb.com/apt $DISTRIB_CODENAME main" | sudo tee etc/apt/sources.list.d/rethinkdb.list
+wget -qO- https://download.rethinkdb.com/apt/pubkey.gpg | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install rethinkdb
+```
+When RethinkDB has installed, run the following commands one at a time:
+```bash
+screen -S rethinkdb
+rethinkdb --bind all
+```
+If RethinkDB runs without errors, you should be good to go. When this is the case, hit Ctrl + A and then Ctrl + D to detach from the screen session.
+
+WildBeast has a system built in to create the required databases and tables for you without extra effort. To do this, execute this:
+```bash
+node DougBot.js --createdatabase
+```
+After this it will tell you to restart without the parameter there. Don't do that yet, leave that to post-config.
 ##Configuration
 ####Setting up SFTP
 Next we'll make a config file for WildBeast. Unless you love your command line and editing stuff that way, this is the step where we'd advise you to bring out FileZilla. Using this program, you can transfer files from and to the server. This speeds up the editing process.
@@ -102,9 +126,8 @@ Connect to the server in FileZilla. You should now see the so-called remote site
 Right click that file and select "Download". This will download the file to your computer for editing. On the left-hand side of the screen, you can see where the file was downloaded.
 Find `config.example.json` on your PC and open it using Notepad++ or any other code editor. **Do not edit it with Windows Notepad, that will be a mess.**
 ###The config file
-When opening the config file, you should have a file that looks like this. (The CSE is deprecated and likely to be removed, but the others are still needed)
+When opening the config file, you should have a file that looks like the [example config](https://github.com/TheSharks/WildBeast/blob/master/config.example.json) (The CSE is deprecated and likely to be removed, but the others are still needed)
 
-![Example config](https://s22.postimg.org/likjjqfi9/exampleconfig.png)
 We'll now walk you through the different sections in the config and what they do.
 ####Bot section
 Property | Explanation | Notes
@@ -114,6 +137,13 @@ token | OAuth token for the bot. | Refer to the "Making the config" section.
 email | Email for normal user account that the bot will use. | **DO NOT** input your personal login details here.
 password | Password for the account mentioned above. | As above.
 oauth | The OAuth URL for the bot. | Refer to the "Making the config" section.
+####Database section
+Property | Explanation | Notes
+-------- | ----------- | -----
+host | Points to WildBeast's database, localhost by default. | Don't modify unless you have a remote database set up.
+port | Specifies which network port the RethinkDB server is running on. | As above. Default is 28015.
+password | Password to RethinkDB user. | Admin account has no password by default. Don't set a password for the admin account unless you want to have to edit this.
+user | RethinkDB user account to use for accessing the database. | Admin by default. Admin will have permission to all databases so it should stay like this.
 ####Settings section
 Property | Explanation | Notes
 -------- | ----------- | -----
@@ -211,9 +241,9 @@ To test if you've done everything correctly, you can do a "test run" with the bo
 
 Run the following command within the bot's folder:
 ```bash
-node DougBot.js --noinitial
+node DougBot.js
 ```
-The noinitial parameter will skip the configuration process via the console (As you already did that manually in the previous step) and skip straight to running.
+Upon first run, the bot will automatically create the database tables needed to run it.
 
 If the bot runs without any errors, you have had success so far!
 
