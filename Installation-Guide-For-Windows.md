@@ -37,7 +37,7 @@ After selecting the start menu folder, this is where things get precise. **Make 
 ![Git 4](https://s10.postimg.org/e33sf4p6h/gitsetup5.png)
 
 **And in text:**
-`Use Git from Git Bash only` (In *Adjusting your PATH environment*)
+`Use Git from the Windows Command Line` (In *Adjusting your PATH environment*)
 `Checkout Windows-style, commit Unix-style endings` (In *Configure the line ending conversions*)
 `Use OpenSSH`(In *Choosing the SSH executable*)
 `Use MinTTY (the default terminal MSYS2)` (In *Configuring the terminal emulator to use with Git Bash*)
