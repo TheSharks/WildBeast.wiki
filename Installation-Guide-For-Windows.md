@@ -31,7 +31,7 @@ Once downloaded, run the installer. Read the license and continue. Once you get 
 
 After selecting the start menu folder, this is where things get precise. **Make sure that you tick the boxes exactly as follows!**
 
-![Git 1](https://s10.postimg.org/pbmkgnse1/gitsetup2.png)
+![Git 1](https://s22.postimg.org/arc7ez4sx/gitsetup2.png)
 ![Git 2](https://s10.postimg.org/7mutp1gmx/gitsetup3.png)
 ![Git 3](https://s10.postimg.org/auzb232wp/gitsetup4.png)
 ![Git 4](https://s10.postimg.org/e33sf4p6h/gitsetup5.png)
