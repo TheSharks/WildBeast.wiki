@@ -39,7 +39,7 @@ v6.9.1
 ####Retrieving WildBeast
 Now we'll retrieve the WildBeast files via Git. Install it with the following command:
 ```bash
-apt-get install git
+sudo apt-get install git -y
 ```
 When the install completes, clone the WildBeast Git repository.
 ```bash
