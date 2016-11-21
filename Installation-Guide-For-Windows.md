@@ -19,10 +19,11 @@ It's pretty straight forward, just make sure that the features tab looks like th
 ![Node setup parts](https://s17.postimg.org/uyn914gq7/nodesetup.png)
 
 When that's installed, it's time to retrieve the WB repository.
-####Installing Git and retrieving WildBeast
+##Installing Git and retrieving WildBeast
 Next we'll install Git to be able to download WildBeast.
 Start off by going to [the Git download page](https://git-scm.com/downloads) and download the Windows installer.
 ![Git download](https://s14.postimg.org/97k1xob41/gitdl.png)
+  
 **NOTE:** The installation process of Git has to go exactly as described below, otherwise you will have to take longer ways around!
 
 Once downloaded, run the installer. Read the license and continue. Once you get to the component selection, *make sure that it looks at least like this!*
@@ -31,20 +32,19 @@ Once downloaded, run the installer. Read the license and continue. Once you get 
 
 After selecting the start menu folder, this is where things get precise. **Make sure that you tick the boxes exactly as follows!**
 
-![Git 1](https://s22.postimg.org/arc7ez4sx/gitsetup2.png)
+![Git 1](https://s15.postimg.org/pvrcwsjor/2016_11_06_11_58_39_Git_2_10_2_Setup.png)
 ![Git 2](https://s10.postimg.org/7mutp1gmx/gitsetup3.png)
 ![Git 3](https://s10.postimg.org/auzb232wp/gitsetup4.png)
 ![Git 4](https://s10.postimg.org/e33sf4p6h/gitsetup5.png)
 
-**And in text:**
-`Use Git from the Windows Command Line` (In *Adjusting your PATH environment*)
-`Checkout Windows-style, commit Unix-style endings` (In *Configure the line ending conversions*)
-`Use OpenSSH`(In *Choosing the SSH executable*)
-`Use MinTTY (the default terminal MSYS2)` (In *Configuring the terminal emulator to use with Git Bash*)
-When you've gotten that straight, **you've set up Git in the way we intend to use it!**
+**And in text:**  
+`Use Git from the Windows Command Prompt` (In *Adjusting your PATH environment*)  
+`Checkout Windows-style, commit Unix-style endings` (In *Configure the line ending conversions*)  
+`Use OpenSSH`(In *Choosing the SSH executable*)  
+`Use MinTTY (the default terminal MSYS2)` (In *Configuring the terminal emulator to use with Git Bash*)  
+When you've gotten that straight, **you've set up Git in the way we intend to use it!**		
 
-Next, we'll retrieve the WildBeast GitHub repository, or clone in Git terms. This means that we download the bot using the Git SCM system.
-Now, you might ask: *Why are we doing this? Can't I just download a ZIP package?*
+Next, we'll retrieve the WildBeast GitHub repository, or clone in Git terms. This means that we download the bot using the Git SCM system. Now, you might ask: *Why are we doing this? Can't I just download a ZIP package?*  
 The answer is: No. We're making it easier for you in the future to update WildBeast, just follow along for now.
 
 You'd want to figure out where you want the bot to be downloaded. Something simple like the root of the C:\ drive (Possibly some other drive, though **NOT A FLASH DRIVE**) or optionally your Desktop could be fine.
@@ -57,12 +57,26 @@ Let it clone the Git repository. When it's done, you should have the following o
 
 ![Successfully cloned](https://s16.postimg.org/uyuqfkmj9/gitclone.png)
 
-**NOTE:** If you get any errors, see [the FAQ](https://github.com/TheSharks/WildBeast/wiki/Installation-FAQ) before asking questions!
+**NOTE:** If you get any errors, see [the FAQ](faq.md) before asking questions!
 
 Now, why did we do it this way? The reason is simple: Ease of updating. If we make a commit to the repository (Smaller update), you can apply that update to your bot in seconds *without having to redo anything*. If you downloaded a ZIP package, you would **have to redownload the entire ZIP package again before it's updated!**
 That is the reason to why we use Git to download WildBeast.
 
 You have now successfully cloned the WildBeast Git repository!
+####Installing Python 2.7.12
+From WildBeast version 4.0.0 onwards, the fibers package is used in the bot. This package requires Python 2.7 to install, and hence we will also install that.
+
+[Click here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) to directly download the Python 2.7 installer. (Official source from python.org)
+
+Open the installer. Other options don't matter that much, but these two screens are crucial to have **exactly as follows!**
+
+![Python 2.7 install 1](https://i.imgur.com/GTU2Shh.png)
+
+![Python 2.7 install 2](https://i.imgur.com/cu4SsNq.png)
+
+It is especially important that you have all the boxes ticked in the latter image in order for this to work properly. Once you have completed this, proceed to the next step.
+
+**Important note to anyone that is running Python 3.5:** The PATH variables will be duplicated but the one that was previously installed stays as the one that is referred to as `python`. So if you installed 3.5 before, you're cool. But if you intend on installing 3.5 and using it primarily after this, you need to make changes to the variables. If you want to do this and need help, you can come ask on our help server.
 ####Installing the Node dependencies
 
 Now it's time to install the Node dependencies for the bot. These are smaller packages that WildBeast relies on to run.
