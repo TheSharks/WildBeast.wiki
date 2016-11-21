@@ -34,7 +34,7 @@ node --version
 ```
 The output should then be this or close to that.
 ```bash
-v5.10.1
+v6.9.1
 ```
 ####Retrieving WildBeast
 Now we'll retrieve the WildBeast files via Git. Install it with the following command:
